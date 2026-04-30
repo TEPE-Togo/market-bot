@@ -2,7 +2,7 @@
 
 > **Poste visé :** Stagiaire Développeur Full Stack  
 > **Stack attendue :** Next.js · Tailwind · FastAPI · PostgreSQL · Redis · Docker  
-> **Soumission :** Fork ce repo → développe → envoie le lien de ton repo à [recrutement@karaba.africa]
+> **Soumission :** Fork ce repo → développe → envoie le lien de ton repo à [careers@karaba.africa]
 
 ---
 
@@ -167,7 +167,7 @@ marketbot/
 2. Développe sur ta propre branche ou directement sur `main`
 3. Assure-toi que `docker compose up` démarre tout sans erreur
 4. Ton README doit inclure : URL du dashboard, URL du bot, identifiants admin de test
-5. Envoie le lien de ton repo GitHub à **recrutement@karaba.africa** avec en objet : `[STAGE FULLSTACK] Ton Nom`
+5. Envoie le lien de ton repo GitHub à **careers@karaba.africa** avec en objet : `[STAGE FULLSTACK] Ton Nom`
 
 > ⚠️ Un repo sans Docker Compose fonctionnel, sans simulateur conversationnel opérationnel, ou sans README de lancement sera automatiquement écarté.
 
